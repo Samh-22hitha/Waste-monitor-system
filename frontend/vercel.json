@@ -1,0 +1,8 @@
+﻿{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://waste-monitor-system-2.onrender.com/$1"
+    }
+  ]
+}
